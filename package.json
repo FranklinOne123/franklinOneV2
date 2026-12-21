@@ -6,7 +6,7 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
@@ -14,12 +14,12 @@
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
-    "@opennextjs/cloudflare": "^1.20.6",
-    "framer-motion": "^12.9.7",
+    "@opennextjs/cloudflare": "^1.21.2",
+    "framer-motion": "^12.43.0",
     "lottie-react": "^2.4.1",
-    "next": "^15.5.25",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-icons": "^5.5.0",
     "react-lottie-player": "^2.1.0",
     "react-slick": "^0.30.3",
@@ -30,12 +30,12 @@
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "eslint": "^9",
-    "eslint-config-next": "15.3.1",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "wrangler": "^4.136.2"
+    "wrangler": "^4.176.1"
   }
 }
