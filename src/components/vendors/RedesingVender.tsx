@@ -1,5 +1,5 @@
 "use client";
-import { motion } from 'framer-motion';
+import { motion , type Variants } from 'framer-motion';
 // import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
@@ -102,7 +102,7 @@ import VendorSlider from './VendorsSlider';
 const RedesingVender = () => {
     const [isMobile, setIsMobile] = useState(false);
     const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-    const fadeInUp = {
+    const fadeInUp: Variants = {
         hidden: { opacity: 0, y: 60 },
         visible: {
         opacity: 1,
@@ -141,7 +141,7 @@ const RedesingVender = () => {
         };
     }, []);
 
-    // const containerVariants = {
+    // const containerVariants: Variants = {
     //     hidden: {},
     //     visible: {
     //         transition: {
@@ -150,7 +150,7 @@ const RedesingVender = () => {
     //     }
     // };
 
-    // const itemVariants = {
+    // const itemVariants: Variants = {
     //     hidden: { opacity: 0, y: 20 },
     //     visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
     // };

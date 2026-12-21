@@ -2,7 +2,7 @@
 
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { motion , type Variants } from 'framer-motion';
 import { useEffect, useRef } from 'react';
 
 // TypeScript interface for news items
@@ -106,7 +106,7 @@ export default function NewsDetail({ id }: { id: string }) {
   }
   
   // Animation variants
-  const fadeInUp = {
+  const fadeInUp: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: { 
       opacity: 1, 
@@ -115,7 +115,7 @@ export default function NewsDetail({ id }: { id: string }) {
     }
   };
   
-  const staggerChildren = {
+  const staggerChildren: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
