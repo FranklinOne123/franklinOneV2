@@ -1,10 +1,10 @@
 "use client";
-import { motion } from 'framer-motion';
+import { motion , type Variants } from 'framer-motion';
 import Image from 'next/image';
 
 const VisionMissionSection = () => {
   // Animation variants for better organization
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -15,7 +15,7 @@ const VisionMissionSection = () => {
     }
   };
 
-  const fadeInUp = {
+  const fadeInUp: Variants = {
     hidden: { opacity: 0, y: 60 },
     visible: {
       opacity: 1,

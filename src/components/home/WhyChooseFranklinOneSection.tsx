@@ -1,5 +1,5 @@
 "use client";
-import { motion } from 'framer-motion';
+import { motion , type Variants } from 'framer-motion';
 
 const WhyChooseFranklinOneSection = () => {
   const valueProps = [
@@ -21,7 +21,7 @@ const WhyChooseFranklinOneSection = () => {
   ];
 
   // Animation variants
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -32,7 +32,7 @@ const WhyChooseFranklinOneSection = () => {
     }
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: {
       opacity: 1,
@@ -41,7 +41,7 @@ const WhyChooseFranklinOneSection = () => {
     }
   };
 
-  const imageVariants = {
+  const imageVariants: Variants = {
     hidden: { opacity: 0, scale: 0.8, rotateY: -30 },
     visible: {
       opacity: 1,
@@ -51,7 +51,7 @@ const WhyChooseFranklinOneSection = () => {
     }
   };
 
-  const tagVariants = {
+  const tagVariants: Variants = {
     hidden: { opacity: 0, x: -20 },
     visible: { 
       opacity: 1, 

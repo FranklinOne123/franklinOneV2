@@ -1,5 +1,5 @@
 "use client";
-import { motion } from 'framer-motion';
+import { motion , type Variants, type Transition } from 'framer-motion';
 import Image from 'next/image';
 
 // Extracted team data from your image
@@ -39,13 +39,13 @@ const gradientAnimation = {
     backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
   };
 
-  const gradientTransition = {
+  const gradientTransition: Transition = {
     repeat: Infinity,
     duration: 6,
     ease: "easeInOut"
   };
 const TeamMembersSection = () => {
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -56,7 +56,7 @@ const TeamMembersSection = () => {
     },
   };
 
-  const fadeInUp = {
+  const fadeInUp: Variants = {
     hidden: { opacity: 0, y: 40 },
     visible: {
       opacity: 1,
