@@ -210,28 +210,44 @@ const HeroSection = () => {
               >
                 {/* Security badge */}
                 <motion.div
-                  className="inline-flex items-center px-4 py-2 bg-[var(--color-primary)]/20 backdrop-blur-sm rounded-full border border-[var(--color-primary)]/30 mb-8"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.7, delay: 0.1 }}
+                  className="relative inline-flex items-center px-8 py-4 mb-10"
+                  initial={{ opacity: 0, y: 30, scale: 0.95 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  transition={{ duration: 0.8, delay: 0.1, type: 'spring', stiffness: 100 }}
                 >
-                  <div className="w-2 h-2 bg-[var(--color-primary)] rounded-full mr-3 animate-pulse"></div>
-                  <span className="text-white text-sm font-medium">CYBERSECURITY PROFESSIONALS</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-primary)]/20 via-[var(--color-primary)]/30 to-[var(--color-primary)]/20 backdrop-blur-md rounded-full border border-[var(--color-primary)]/40 shadow-lg"></div>
+                  <div className="relative flex items-center">
+                    <div className="w-3 h-3 bg-[var(--color-primary)] rounded-full mr-4 animate-pulse"></div>
+                    <span className="text-sm font-semibold text-gray-200 tracking-wider uppercase">CYBERSECURITY PROFESSIONALS</span>
+                  </div>
                 </motion.div>
 
                 <motion.h1
-                  className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight"
-                  initial={{ opacity: 0, y: 30 }}
+                  className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight tracking-tight"
+                  initial={{ opacity: 0, y: 30, originX: 0 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.7, delay: 0.2 }}
+                  transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
+                  style={{ transformOrigin: 'left center' }}
                 >
-                  <span className="bg-gradient-to-r from-white to-[var(--color-primary)] bg-clip-text text-transparent">
+                  <motion.span
+                    className="bg-gradient-to-r from-white via-[var(--color-primary)] to-[#f15a22] bg-clip-text text-transparent"
+                    initial={{ backgroundPosition: '0% 50%' }}
+                    animate={{ backgroundPosition: '100% 50%' }}
+                    transition={{
+                      duration: 3,
+                      repeat: Infinity,
+                      repeatType: 'reverse'
+                    }}
+                    style={{ backgroundSize: '200% 200%' }}
+                  >
                     {slide.title}
-                  </span>
+                  </motion.span>
                 </motion.h1>
 
+                <div className="w-24 h-1 bg-[var(--color-primary)] mx-auto mb-8 rounded-full shadow-lg shadow-[var(--color-primary)]/30"></div>
+
                 <motion.p
-                  className="text-lg sm:text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto px-4 mb-8 leading-relaxed"
+                  className="text-lg sm:text-xl md:text-2xl text-gray-200 max-w-4xl mx-auto px-4 mb-8 leading-relaxed"
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.7, delay: 0.4 }}
@@ -245,15 +261,15 @@ const HeroSection = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.6 }}
                 >
-                  <Link
+                  <motion.a
+                    className="bg-gradient-to-r from-[var(--color-primary)] to-[#f15a22] text-white font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 ease-in-out flex items-center justify-center relative overflow-hidden"
                     href="/solutions"
-                    className="group bg-[var(--color-primary)] hover:bg-[var(--color-primary-dark)] text-white font-bold py-4 px-8 rounded-lg text-lg transition duration-300 ease-in-out transform hover:-translate-y-1 shadow-2xl flex items-center"
                   >
                     <span>Explore Solutions</span>
                     <svg className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
-                  </Link>
+                  </motion.a>
                   <Link
                     href="/contact-us"
                     className="border-2 border-white text-white hover:bg-white hover:text-[var(--color-primary)] font-bold py-4 px-8 rounded-lg text-lg transition duration-300 backdrop-blur-sm"

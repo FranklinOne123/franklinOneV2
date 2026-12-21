@@ -1,11 +1,23 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
-  trailingSlash: true,
-  images: {
-    unoptimized: true,
-  },
+    trailingSlash: true,
+    images: {
+       unoptimized: true,
+    },
+    //defualt code 
+  //  images: {
+  //    remotePatterns: [
+  //      {
+  //        protocol: 'https',
+  //        hostname: '**',
+  //      },
+  //      {
+  //        protocol: 'http',
+  //        hostname: '**',
+  //      },
+  //    ],
+  //  },
 };
 
 export default nextConfig;
